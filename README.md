@@ -12,16 +12,17 @@ Software engineer from Armenia with about 5 years of experience building web app
 
 **Backend:** PHP (Laravel, Yii2), Node.js (NestJS, Express), TypeScript  
 **Frontend:** Vue.js, Inertia.js, Tailwind CSS  
-**Databases:** MySQL, MongoDB, SQL  
-**Tools:** Git, Docker, PHPUnit
+**Databases:** MySQL, MongoDB, Redis, SQL  
+**Tools:** Git, Docker, GitHub Actions, Jest, PHPUnit
 
 ## Featured projects
 
 | Project | Stack | What it shows |
 |---|---|---|
+| [dependency-vulnerability-checker](https://github.com/karinebabajanyan/dependency-vulnerability-checker) | NestJS, TypeScript, MongoDB, Redis, Docker | Scans `package-lock.json` and ranks vulnerabilities by real risk (CISA KEV, EPSS, OWASP), AI explanations, scan history, 250 unit tests, CI |
+| [physics-in-code](https://github.com/karinebabajanyan/physics-in-code) | Node.js | Physics ideas explained through small runnable code examples |
 | [miniDashboard](https://github.com/karinebabajanyan/miniDashboard) | Laravel 11, Vue 3, Inertia | Role-based access, service layer, admin CRUD |
 | [userPhoneCrud](https://github.com/karinebabajanyan/userPhoneCrud) | Node.js, Express, MongoDB | REST API with controllers, services and models |
-| [physics-in-code](https://github.com/karinebabajanyan/physics-in-code) | Node.js | Physics ideas explained through small runnable code examples |
 
 ## Contact
 
